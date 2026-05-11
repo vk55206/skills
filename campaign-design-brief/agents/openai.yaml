@@ -1,0 +1,7 @@
+interface:
+  display_name: "Campaign Design Brief"
+  short_description: "Briefs for campaigns, pages, and ads"
+  default_prompt: "Use $campaign-design-brief to turn my campaign, page, or design idea into a clear brief and concrete creative outputs."
+
+policy:
+  allow_implicit_invocation: true
